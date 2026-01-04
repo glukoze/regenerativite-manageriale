@@ -1,0 +1,1652 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Test gratuit pour évaluer la régénérativité de votre style managérial. 10 questions pour découvrir si vous créez plus de valeur que vous n'en consommez.">
+    <meta property="og:title" content="Test : Évaluez la régénérativité de votre style managérial">
+    <meta property="og:description" content="10 questions pour découvrir quel type de manager régénératif vous êtes">
+    <meta property="og:type" content="website">
+    <title>Test : Évaluez la régénérativité de votre style managérial | Management Régénératif</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2E7D32;
+            --primary-light: #4CAF50;
+            --primary-dark: #1B5E20;
+            --secondary: #FF6F00;
+            --secondary-dark: #E65100;
+            --bg-light: #F5F5F5;
+            --bg-cream: #FAFAF5;
+            --text-dark: #212121;
+            --text-medium: #616161;
+            --text-light: #9E9E9E;
+            --white: #FFFFFF;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --shadow-hover: 0 8px 25px rgba(0, 0, 0, 0.15);
+            --border-radius: 16px;
+            --border-radius-sm: 8px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(180deg, #E8F5E9 0%, #C8E6C9 50%, #A5D6A7 100%);
+            min-height: 100vh;
+            padding: 20px;
+            line-height: 1.7;
+            color: var(--text-dark);
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 50px 30px;
+            background: var(--white);
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+        }
+
+        .header-icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            color: var(--primary-dark);
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        header .subtitle {
+            color: var(--text-medium);
+            font-size: 1.15rem;
+            max-width: 600px;
+            margin: 0 auto 20px;
+        }
+
+        .header-stats {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 25px;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            display: block;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .stat-label {
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+
+        /* Intro Box */
+        .intro-box {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: var(--white);
+            padding: 30px;
+            border-radius: var(--border-radius);
+            margin-bottom: 30px;
+            box-shadow: var(--shadow);
+        }
+
+        .intro-box h2 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .intro-box p {
+            opacity: 0.95;
+            margin-bottom: 15px;
+        }
+
+        .intro-box ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .intro-box li {
+            padding: 8px 0;
+            padding-left: 30px;
+            position: relative;
+        }
+
+        .intro-box li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #81C784;
+            font-weight: bold;
+        }
+
+        /* Scale Legend */
+        .scale-legend {
+            display: flex;
+            justify-content: space-between;
+            background: var(--white);
+            padding: 20px 30px;
+            border-radius: var(--border-radius);
+            margin-bottom: 30px;
+            box-shadow: var(--shadow);
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .scale-item {
+            text-align: center;
+            flex: 1;
+            min-width: 80px;
+        }
+
+        .scale-number {
+            display: block;
+            width: 40px;
+            height: 40px;
+            line-height: 40px;
+            border-radius: 50%;
+            background: var(--primary-light);
+            color: var(--white);
+            font-weight: 700;
+            margin: 0 auto 8px;
+        }
+
+        .scale-label {
+            font-size: 0.8rem;
+            color: var(--text-medium);
+        }
+
+        /* Progress */
+        .progress-container {
+            background: var(--white);
+            padding: 20px 25px;
+            border-radius: var(--border-radius);
+            margin-bottom: 30px;
+            box-shadow: var(--shadow);
+        }
+
+        .progress-text {
+            display: flex;
+            justify-content: space-between;
+            color: var(--text-medium);
+            margin-bottom: 12px;
+            font-weight: 500;
+        }
+
+        .progress-bar {
+            background: var(--bg-light);
+            border-radius: 10px;
+            height: 12px;
+            overflow: hidden;
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .progress-fill {
+            background: linear-gradient(90deg, var(--primary-light), var(--primary));
+            height: 100%;
+            border-radius: 10px;
+            transition: width 0.5s ease;
+        }
+
+        /* Question Cards */
+        .question-card {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            padding: 35px;
+            margin-bottom: 25px;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-left: 5px solid var(--primary-light);
+        }
+
+        .question-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .question-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .question-number {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: var(--white);
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            font-weight: 700;
+            font-size: 1.1rem;
+            flex-shrink: 0;
+        }
+
+        .question-title {
+            color: var(--primary-dark);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-weight: 600;
+        }
+
+        .question-main {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .question-context {
+            color: var(--text-medium);
+            margin-bottom: 25px;
+            padding: 20px;
+            background: var(--bg-cream);
+            border-radius: var(--border-radius-sm);
+            border-left: 3px solid var(--primary-light);
+            font-style: italic;
+        }
+
+        .question-indicators {
+            background: var(--bg-light);
+            padding: 20px 25px;
+            border-radius: var(--border-radius-sm);
+            margin-bottom: 30px;
+        }
+
+        .question-indicators h4 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+            font-weight: 600;
+        }
+
+        .question-indicators ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .question-indicators li {
+            position: relative;
+            padding-left: 28px;
+            margin-bottom: 10px;
+            color: var(--text-medium);
+        }
+
+        .question-indicators li::before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        /* Rating Buttons */
+        .rating-container {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .rating-btn {
+            width: 65px;
+            height: 65px;
+            border: 3px solid var(--primary-light);
+            background: var(--white);
+            border-radius: 50%;
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--primary);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .rating-btn:hover {
+            background: var(--primary-light);
+            color: var(--white);
+            transform: scale(1.1);
+        }
+
+        .rating-btn.selected {
+            background: var(--primary);
+            color: var(--white);
+            border-color: var(--primary-dark);
+            transform: scale(1.15);
+            box-shadow: 0 4px 15px rgba(46, 125, 50, 0.4);
+        }
+
+        .rating-btn.selected::after {
+            content: "✓";
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: var(--secondary);
+            color: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            font-size: 0.8rem;
+            line-height: 24px;
+        }
+
+        /* Submit Button */
+        .submit-container {
+            text-align: center;
+            margin: 50px 0;
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--secondary-dark) 100%);
+            color: var(--white);
+            border: none;
+            padding: 20px 60px;
+            font-size: 1.3rem;
+            font-weight: 700;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: var(--shadow);
+        }
+
+        .submit-btn:hover:not(:disabled) {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .submit-btn:disabled {
+            background: #BDBDBD;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .submit-hint {
+            margin-top: 15px;
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        /* Results Section */
+        .results-section {
+            display: none;
+            animation: fadeIn 0.8s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Score Header */
+        .results-header {
+            text-align: center;
+            padding: 50px 40px;
+            background: var(--white);
+            border-radius: var(--border-radius);
+            margin-bottom: 30px;
+            box-shadow: var(--shadow);
+        }
+
+        .score-circle {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            margin: 0 auto 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            position: relative;
+        }
+
+        .score-circle::before {
+            content: "";
+            position: absolute;
+            inset: -5px;
+            border-radius: 50%;
+            padding: 5px;
+            background: linear-gradient(135deg, rgba(255,255,255,0.3), transparent);
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+        }
+
+        .score-circle.level-10 { background: linear-gradient(135deg, #1B5E20, #2E7D32); }
+        .score-circle.level-9 { background: linear-gradient(135deg, #2E7D32, #388E3C); }
+        .score-circle.level-8 { background: linear-gradient(135deg, #388E3C, #43A047); }
+        .score-circle.level-7 { background: linear-gradient(135deg, #43A047, #4CAF50); }
+        .score-circle.level-6 { background: linear-gradient(135deg, #7CB342, #8BC34A); }
+        .score-circle.level-5 { background: linear-gradient(135deg, #AFB42B, #CDDC39); }
+        .score-circle.level-4 { background: linear-gradient(135deg, #F9A825, #FBC02D); }
+        .score-circle.level-3 { background: linear-gradient(135deg, #FF8F00, #FFA000); }
+        .score-circle.level-2 { background: linear-gradient(135deg, #EF6C00, #F57C00); }
+        .score-circle.level-1 { background: linear-gradient(135deg, #D84315, #E64A19); }
+
+        .score-number {
+            font-size: 4rem;
+            font-weight: 700;
+            line-height: 1;
+        }
+
+        .score-label {
+            font-size: 1rem;
+            opacity: 0.9;
+            margin-top: 5px;
+        }
+
+        .result-badge {
+            display: inline-block;
+            padding: 8px 25px;
+            background: var(--bg-light);
+            border-radius: 50px;
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+        }
+
+        .result-title {
+            font-size: 2rem;
+            color: var(--primary-dark);
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .result-description {
+            color: var(--text-medium);
+            font-size: 1.1rem;
+            max-width: 650px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+
+        /* Detailed Analysis */
+        .analysis-section {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow);
+        }
+
+        .analysis-section h3 {
+            color: var(--primary-dark);
+            margin-bottom: 25px;
+            font-size: 1.4rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .analysis-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .analysis-card {
+            padding: 25px;
+            border-radius: var(--border-radius-sm);
+            border: 2px solid var(--bg-light);
+        }
+
+        .analysis-card.strengths {
+            background: linear-gradient(135deg, #E8F5E9, #C8E6C9);
+            border-color: var(--primary-light);
+        }
+
+        .analysis-card.weaknesses {
+            background: linear-gradient(135deg, #FFF3E0, #FFE0B2);
+            border-color: #FFB74D;
+        }
+
+        .analysis-card h4 {
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .analysis-card.strengths h4 { color: var(--primary-dark); }
+        .analysis-card.weaknesses h4 { color: #E65100; }
+
+        .analysis-card ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .analysis-card li {
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .analysis-card li:last-child {
+            border-bottom: none;
+        }
+
+        .score-badge {
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .score-badge.high { background: var(--primary); color: white; }
+        .score-badge.medium { background: #FFA000; color: white; }
+        .score-badge.low { background: #E64A19; color: white; }
+
+        /* Score Breakdown */
+        .scores-breakdown {
+            margin-top: 30px;
+        }
+
+        .score-bar {
+            margin-bottom: 20px;
+        }
+
+        .score-bar-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .score-bar-title {
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .score-bar-value {
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 0.9rem;
+        }
+
+        .score-bar-track {
+            background: var(--bg-light);
+            border-radius: 8px;
+            height: 14px;
+            overflow: hidden;
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .score-bar-fill {
+            height: 100%;
+            border-radius: 8px;
+            transition: width 1s ease;
+        }
+
+        .score-bar-fill.score-5 { background: linear-gradient(90deg, #1B5E20, #2E7D32); }
+        .score-bar-fill.score-4 { background: linear-gradient(90deg, #388E3C, #4CAF50); }
+        .score-bar-fill.score-3 { background: linear-gradient(90deg, #F9A825, #FBC02D); }
+        .score-bar-fill.score-2 { background: linear-gradient(90deg, #EF6C00, #F57C00); }
+        .score-bar-fill.score-1 { background: linear-gradient(90deg, #D84315, #E64A19); }
+
+        /* Action Plan */
+        .action-plan {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow);
+        }
+
+        .action-plan h3 {
+            color: var(--primary-dark);
+            margin-bottom: 10px;
+            font-size: 1.4rem;
+        }
+
+        .action-plan .plan-intro {
+            color: var(--text-medium);
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid var(--bg-light);
+        }
+
+        .action-timeline {
+            position: relative;
+            padding-left: 30px;
+        }
+
+        .action-timeline::before {
+            content: "";
+            position: absolute;
+            left: 8px;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: linear-gradient(180deg, var(--primary), var(--primary-light));
+            border-radius: 3px;
+        }
+
+        .action-phase {
+            position: relative;
+            margin-bottom: 35px;
+            padding: 25px;
+            background: var(--bg-light);
+            border-radius: var(--border-radius-sm);
+            border-left: 4px solid var(--primary);
+        }
+
+        .action-phase::before {
+            content: "";
+            position: absolute;
+            left: -34px;
+            top: 30px;
+            width: 16px;
+            height: 16px;
+            background: var(--primary);
+            border-radius: 50%;
+            border: 3px solid var(--white);
+            box-shadow: var(--shadow);
+        }
+
+        .phase-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .phase-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+        }
+
+        .phase-duration {
+            background: var(--primary);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .phase-description {
+            color: var(--text-medium);
+            margin-bottom: 20px;
+        }
+
+        .phase-actions {
+            list-style: none;
+            padding: 0;
+        }
+
+        .phase-actions li {
+            padding: 12px 0;
+            border-bottom: 1px dashed rgba(0,0,0,0.1);
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .phase-actions li:last-child {
+            border-bottom: none;
+        }
+
+        .action-icon {
+            font-size: 1.3rem;
+            flex-shrink: 0;
+        }
+
+        .action-content {
+            flex: 1;
+        }
+
+        .action-title {
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 5px;
+        }
+
+        .action-detail {
+            font-size: 0.9rem;
+            color: var(--text-medium);
+        }
+
+        /* Priority Focus */
+        .priority-focus {
+            background: linear-gradient(135deg, #FFF8E1, #FFECB3);
+            border: 2px solid #FFB74D;
+            border-radius: var(--border-radius);
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+
+        .priority-focus h3 {
+            color: #E65100;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .priority-item {
+            background: white;
+            padding: 20px;
+            border-radius: var(--border-radius-sm);
+            margin-bottom: 15px;
+            border-left: 4px solid #FF9800;
+        }
+
+        .priority-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .priority-item h4 {
+            color: var(--text-dark);
+            margin-bottom: 10px;
+        }
+
+        .priority-item p {
+            color: var(--text-medium);
+            font-size: 0.95rem;
+        }
+
+        /* Restart Button */
+        .restart-btn {
+            display: block;
+            margin: 30px auto;
+            background: transparent;
+            color: var(--primary);
+            border: 3px solid var(--primary);
+            padding: 15px 40px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .restart-btn:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-medium);
+        }
+
+        footer p {
+            margin-bottom: 10px;
+        }
+
+        footer a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.6rem; }
+            .question-main { font-size: 1.1rem; }
+            .rating-btn { width: 55px; height: 55px; font-size: 1.2rem; }
+            .score-circle { width: 160px; height: 160px; }
+            .score-number { font-size: 3rem; }
+            .result-title { font-size: 1.5rem; }
+            .analysis-grid { grid-template-columns: 1fr; }
+            .action-timeline { padding-left: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="header-icon">🌱</div>
+            <h1>Évaluez la régénérativité de votre style managérial</h1>
+            <p class="subtitle">10 questions pour découvrir si vous créez plus de valeur que vous n'en consommez, et comment progresser vers un leadership qui fait grandir.</p>
+            <div class="header-stats">
+                <div class="stat-item">
+                    <span class="stat-number">10</span>
+                    <span class="stat-label">Questions</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">5</span>
+                    <span class="stat-label">Minutes</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">1</span>
+                    <span class="stat-label">Plan d'action</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Quiz Section -->
+        <div id="quiz-section">
+            <div class="intro-box">
+                <h2>📋 Comment répondre ?</h2>
+                <p>Ce diagnostic fonctionne mieux si vous le faites dans un moment calme, avec votre dernière semaine de travail bien en tête.</p>
+                <ul>
+                    <li>Répondez en vous basant sur vos pratiques réelles, pas vos intentions</li>
+                    <li>Pensez à des situations concrètes récentes</li>
+                    <li>Soyez honnête : ce test est pour vous, pas pour impressionner</li>
+                </ul>
+            </div>
+
+            <div class="scale-legend">
+                <div class="scale-item">
+                    <span class="scale-number">1</span>
+                    <span class="scale-label">Jamais</span>
+                </div>
+                <div class="scale-item">
+                    <span class="scale-number">2</span>
+                    <span class="scale-label">Rarement</span>
+                </div>
+                <div class="scale-item">
+                    <span class="scale-number">3</span>
+                    <span class="scale-label">Parfois</span>
+                </div>
+                <div class="scale-item">
+                    <span class="scale-number">4</span>
+                    <span class="scale-label">Souvent</span>
+                </div>
+                <div class="scale-item">
+                    <span class="scale-number">5</span>
+                    <span class="scale-label">Toujours</span>
+                </div>
+            </div>
+
+            <div class="progress-container">
+                <div class="progress-text">
+                    <span>Progression</span>
+                    <span><span id="current-q">0</span>/10 questions</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill" style="width: 0%"></div>
+                </div>
+            </div>
+
+            <div id="questions-container"></div>
+
+            <div class="submit-container">
+                <button class="submit-btn" id="submit-btn" disabled onclick="showResults()">
+                    🎯 Découvrir mes résultats
+                </button>
+                <p class="submit-hint" id="submit-hint">Répondez aux 10 questions pour voir vos résultats</p>
+            </div>
+        </div>
+
+        <!-- Results Section -->
+        <div class="results-section" id="results-section">
+            <div class="results-header">
+                <div class="score-circle" id="score-circle">
+                    <span class="score-number" id="total-score">0</span>
+                    <span class="score-label">sur 50</span>
+                </div>
+                <span class="result-badge" id="result-badge"></span>
+                <h2 class="result-title" id="result-title"></h2>
+                <p class="result-description" id="result-description"></p>
+            </div>
+
+            <div class="analysis-section">
+                <h3>📊 Analyse détaillée de votre profil</h3>
+                <div class="analysis-grid">
+                    <div class="analysis-card strengths">
+                        <h4>💪 Vos forces</h4>
+                        <ul id="strengths-list"></ul>
+                    </div>
+                    <div class="analysis-card weaknesses">
+                        <h4>🎯 Axes de progression</h4>
+                        <ul id="weaknesses-list"></ul>
+                    </div>
+                </div>
+                <div class="scores-breakdown" id="scores-breakdown"></div>
+            </div>
+
+            <div class="priority-focus" id="priority-focus">
+                <h3>⚡ Focus prioritaire</h3>
+                <div id="priority-items"></div>
+            </div>
+
+            <div class="action-plan">
+                <h3>🗺️ Votre plan d'action personnalisé</h3>
+                <p class="plan-intro" id="plan-intro"></p>
+                <div class="action-timeline" id="action-timeline"></div>
+            </div>
+
+
+            <button class="restart-btn" onclick="restartQuiz()">↺ Refaire le test</button>
+        </div>
+
+        <footer>
+            <p>Test issu du livre <strong>« Management Régénératif »</strong></p>
+            <p>Créé avec 🌱 pour les managers qui veulent faire la différence</p>
+        </footer>
+    </div>
+
+    <script>
+        // Questions data
+        const questions = [
+            {
+                id: 1,
+                title: "Raison d'être partagée",
+                question: "Chaque membre de mon équipe peut-il expliquer comment son travail contribue à notre mission commune ?",
+                context: "Un collaborateur qui comprend vraiment la raison d'être va spontanément faire le lien entre son travail quotidien et l'impact global. Il ne dira pas « je fais de la compta », mais plutôt « je veille à ce que nos ressources soient utilisées pour maximiser notre impact ».",
+                indicators: [
+                    "Lors du dernier recrutement, le candidat a-t-il posé des questions sur votre mission ?",
+                    "Vos collaborateurs citent-ils spontanément la mission dans leurs décisions ?",
+                    "Peuvent-ils expliquer à leur enfant de 10 ans pourquoi leur travail est important ?"
+                ]
+            },
+            {
+                id: 2,
+                title: "Révélation des talents",
+                question: "Ai-je découvert et valorisé au moins un talent caché chez chacun de mes collaborateurs cette année ?",
+                context: "Un talent caché, ce n'est pas forcément savoir jongler ou parler mandarin. C'est souvent plus subtil : cette capacité à traduire des données complexes en histoires compréhensibles, ou à créer du lien entre des personnes qui ne se parlaient pas.",
+                indicators: [
+                    "Connaissez-vous trois compétences non-professionnelles de chaque collaborateur ?",
+                    "Avez-vous créé une opportunité pour qu'un talent inattendu s'exprime ?",
+                    "Un collaborateur vous a-t-il surpris positivement cette année ?"
+                ]
+            },
+            {
+                id: 3,
+                title: "Apprentissage par l'erreur",
+                question: "Quand une erreur survient, ma première réaction est-elle de comprendre plutôt que de sanctionner ?",
+                context: "Attention, piège classique. On croit tous être bienveillants face à l'erreur... jusqu'à ce que l'erreur nous coûte un client important. Le vrai test, c'est votre réaction à chaud. Si votre premier réflexe est « Qui a fait ça ? », vous êtes dans la sanction. Si c'est « Qu'est-ce qui s'est passé ? », vous êtes dans l'apprentissage.",
+                indicators: [
+                    "La dernière grosse erreur a-t-elle généré une nouvelle procédure ou compétence ?",
+                    "Vos collaborateurs osent-ils vous annoncer rapidement leurs erreurs ?",
+                    "Célébrez-vous publiquement les apprentissages tirés des échecs ?"
+                ]
+            },
+            {
+                id: 4,
+                title: "Intelligence collective",
+                question: "Mes collaborateurs contribuent-ils activement aux décisions qui les concernent ?",
+                context: "L'intelligence collective, ce n'est pas faire voter l'équipe sur tout et n'importe quoi. C'est reconnaître que celui qui fait le job tous les jours a probablement des idées pertinentes sur comment l'améliorer.",
+                indicators: [
+                    "Sur les 5 dernières décisions importantes, combien ont impliqué l'équipe en amont ?",
+                    "Avez-vous déjà changé d'avis suite à une suggestion d'un collaborateur ?",
+                    "L'équipe propose-t-elle spontanément des solutions ou attend-elle vos directives ?"
+                ]
+            },
+            {
+                id: 5,
+                title: "Expérimentation continue",
+                question: "Encouragé-je mon équipe à tester de nouvelles façons de travailler ?",
+                context: "L'expérimentation, c'est l'oxygène de l'innovation. Mais attention, je ne parle pas de révolutionner l'entreprise chaque lundi. Je parle de ces micro-tests qui, accumulés, transforment profondément les pratiques.",
+                indicators: [
+                    "Combien d'expérimentations sont en cours dans votre équipe actuellement ?",
+                    "Avez-vous un budget dédié aux tests (même minime) ?",
+                    "La phrase « on a toujours fait comme ça » est-elle bannie de votre vocabulaire ?"
+                ]
+            },
+            {
+                id: 6,
+                title: "Valorisation de la diversité",
+                question: "Les différences de perspectives dans mon équipe sont-elles vues comme une richesse ?",
+                context: "La diversité, ce n'est pas juste cocher des cases RH. C'est créer un environnement où le désaccord constructif est encouragé, où l'introvertie créative a autant de poids que l'extraverti charismatique, où le junior peut challenger le senior sans crainte.",
+                indicators: [
+                    "Votre équipe reflète-t-elle une diversité d'âges, d'origines, de parcours ?",
+                    "Les voix discordantes sont-elles écoutées ou étouffées ?",
+                    "Cherchez-vous activement des profils « atypiques » lors des recrutements ?"
+                ]
+            },
+            {
+                id: 7,
+                title: "Résilience collective",
+                question: "Mon équipe rebondit-elle rapidement après les échecs ou les changements ?",
+                context: "La résilience, c'est cette capacité à transformer les crises en opportunités. Une équipe résiliente ne s'effondre pas au premier vent contraire, elle ajuste les voiles et continue la navigation.",
+                indicators: [
+                    "Après le dernier gros pépin, combien de temps a-t-il fallu pour retrouver le rythme ?",
+                    "L'équipe voit-elle les changements comme des menaces ou des opportunités ?",
+                    "Avez-vous des rituels pour digérer collectivement les difficultés ?"
+                ]
+            },
+            {
+                id: 8,
+                title: "Confiance systémique",
+                question: "Mes collaborateurs osent-ils partager leurs doutes et difficultés en équipe ?",
+                context: "La confiance, c'est le terreau de tout le reste. Sans elle, vous pouvez oublier l'innovation, la créativité et l'engagement. Une équipe où règne la confiance, c'est une équipe où on peut dire « je ne sais pas » sans passer pour un incompétent.",
+                indicators: [
+                    "Quand quelqu'un dit « j'ai un problème », quelle est la réaction du groupe ?",
+                    "Les conflits sont-ils gérés ouvertement ou en coulisse ?",
+                    "Connaissez-vous les préoccupations profondes de vos collaborateurs ?"
+                ]
+            },
+            {
+                id: 9,
+                title: "Impact régénératif",
+                question: "Notre travail laisse-t-il notre environnement (clients, collègues, organisation) en meilleur état ?",
+                context: "L'impact régénératif, c'est la signature du management du futur. Il ne s'agit plus de « ne pas nuire » mais d'améliorer activement l'écosystème dans lequel on évolue. Vos clients ressortent-ils grandis de leur interaction avec vous ?",
+                indicators: [
+                    "Pouvez-vous citer trois impacts positifs durables de votre équipe cette année ?",
+                    "Vos parties prenantes vous remercient-elles pour autre chose que le service rendu ?",
+                    "Si votre équipe disparaissait demain, qu'est-ce qui manquerait vraiment à l'écosystème ?"
+                ]
+            },
+            {
+                id: 10,
+                title: "Préparation des transitions",
+                question: "Ai-je aidé mes collaborateurs à développer leur employabilité future, même si c'est ailleurs ?",
+                context: "Voilà LA question qui fait grincer des dents. Former des gens pour qu'ils partent ? Quelle idée ! Et pourtant, c'est exactement ce que font les meilleurs managers régénératifs. Parce qu'un collaborateur qui sait qu'il peut partir est un collaborateur qui choisit de rester.",
+                indicators: [
+                    "Combien de vos anciens collaborateurs ont-ils eu une belle évolution après vous ?",
+                    "Encouragez-vous les formations qui dépassent le strict cadre du poste ?",
+                    "Êtes-vous fier quand quelqu'un de votre équipe décroche un meilleur job ailleurs ?"
+                ]
+            }
+        ];
+
+        // Results data - 10 levels (every 5 points)
+        const resultsData = {
+            "46-50": {
+                badge: "Top 5% des managers",
+                title: "🏆 Leader régénératif d'excellence",
+                description: "Vous incarnez pleinement le management régénératif. Votre équipe ne se contente pas de performer, elle grandit, innove et rayonne bien au-delà de son périmètre. Vous avez compris que votre rôle n'est pas de produire mais de créer les conditions pour que d'autres produisent et s'épanouissent. Votre prochain défi : transmettre cette philosophie à grande échelle.",
+                planIntro: "À votre niveau, il ne s'agit plus de progresser individuellement mais de multiplier votre impact. Voici comment devenir un catalyseur de transformation pour votre organisation entière.",
+                phases: [
+                    {
+                        title: "Documenter votre approche",
+                        duration: "Mois 1-2",
+                        description: "Capitalisez sur vos pratiques pour les rendre transmissibles.",
+                        actions: [
+                            { icon: "📓", title: "Créez votre « journal de bord régénératif »", detail: "Documentez chaque semaine une pratique, une décision, un résultat avec les conditions qui l'ont rendu possible." },
+                            { icon: "🎬", title: "Filmez vos rituels d'équipe", detail: "Capturez vos réunions debout, vos rétros, vos célébrations pour montrer le « comment » concret." },
+                            { icon: "📊", title: "Mesurez votre impact", detail: "Créez un tableau de bord avec vos indicateurs clés : turnover, innovation, bien-être, performance." }
+                        ]
+                    },
+                    {
+                        title: "Former d'autres leaders",
+                        duration: "Mois 3-6",
+                        description: "Transmettez votre savoir-faire à d'autres managers.",
+                        actions: [
+                            { icon: "👥", title: "Mentorez 2-3 managers", detail: "Identifiez des managers motivés et accompagnez-les pendant 6 mois avec des points mensuels structurés." },
+                            { icon: "🎓", title: "Animez des ateliers internes", detail: "Proposez des sessions de 2h sur vos pratiques phares : feedback, délégation, intelligence collective." },
+                            { icon: "🔄", title: "Créez une communauté de pratique", detail: "Lancez un groupe de managers régénératifs qui se retrouvent mensuellement pour échanger." }
+                        ]
+                    },
+                    {
+                        title: "Rayonner à l'externe",
+                        duration: "Mois 6-12",
+                        description: "Partagez votre vision au-delà de votre organisation.",
+                        actions: [
+                            { icon: "🎤", title: "Intervenez en conférence", detail: "Proposez un talk de 20 min sur votre transformation à un événement RH ou management." },
+                            { icon: "✍️", title: "Publiez votre retour d'expérience", detail: "Rédigez un article de fond sur LinkedIn ou Medium avec cas concrets et résultats." },
+                            { icon: "🌐", title: "Rejoignez un réseau d'influence", detail: "Intégrez un groupe comme Les Transformeurs ou le Lab RH pour amplifier votre voix." }
+                        ]
+                    }
+                ]
+            },
+            "41-45": {
+                badge: "Top 10% des managers",
+                title: "🌟 Manager régénératif confirmé",
+                description: "Bravo ! Vous faites partie du club restreint des managers qui créent systématiquement plus de valeur qu'ils n'en consomment. Votre équipe est un terrain fertile où les talents s'épanouissent et les innovations émergent naturellement. Quelques ajustements ciblés vous permettront d'atteindre l'excellence.",
+                planIntro: "Vous avez les fondamentaux. L'enjeu maintenant est de consolider vos acquis, combler vos derniers points faibles et commencer à essaimer votre approche.",
+                phases: [
+                    {
+                        title: "Consolider vos points forts",
+                        duration: "Mois 1-2",
+                        description: "Renforcez ce qui fonctionne déjà bien.",
+                        actions: [
+                            { icon: "📈", title: "Systématisez vos meilleures pratiques", detail: "Transformez vos « coups de génie » en rituels reproductibles et documentés." },
+                            { icon: "🎯", title: "Définissez vos indicateurs de réussite", detail: "Créez 3-5 KPIs régénératifs que vous suivez mensuellement." },
+                            { icon: "💡", title: "Identifiez vos « signature practices »", detail: "Nommez les 3 pratiques qui vous caractérisent et faites-en votre marque de fabrique." }
+                        ]
+                    },
+                    {
+                        title: "Combler les derniers gaps",
+                        duration: "Mois 2-4",
+                        description: "Travaillez vos 2-3 dimensions les plus faibles.",
+                        actions: [
+                            { icon: "🔍", title: "Analysez vos scores faibles", detail: "Pour chaque dimension < 4, identifiez une action concrète à mettre en place ce mois." },
+                            { icon: "🤝", title: "Trouvez un sparring partner", detail: "Identifiez un pair qui excelle là où vous êtes moins fort pour des échanges bi-mensuels." },
+                            { icon: "📚", title: "Formation ciblée", detail: "Investissez dans une formation spécifique sur votre point faible principal." }
+                        ]
+                    },
+                    {
+                        title: "Commencer à essaimer",
+                        duration: "Mois 4-6",
+                        description: "Partagez votre approche autour de vous.",
+                        actions: [
+                            { icon: "👤", title: "Mentorez un manager junior", detail: "Accompagnez un nouveau manager pendant 3 mois avec des points hebdomadaires." },
+                            { icon: "📝", title: "Partagez un cas d'usage", detail: "Écrivez un post LinkedIn sur une réussite concrète de votre équipe." },
+                            { icon: "🗣️", title: "Animez un déjeuner-partage", detail: "Organisez un déj' mensuel avec d'autres managers pour échanger sur vos pratiques." }
+                        ]
+                    }
+                ]
+            },
+            "36-40": {
+                badge: "Top 20% des managers",
+                title: "🌿 Manager en pleine croissance",
+                description: "Vous avez clairement intégré les principes du management régénératif et vous les mettez en pratique avec régularité. Votre équipe en ressent les bénéfices. Vous êtes sur la bonne trajectoire, et quelques ajustements vous permettront de franchir un cap significatif.",
+                planIntro: "Vous êtes au moment charnière où les bonnes habitudes doivent devenir des automatismes. Concentrez-vous sur la constance et l'approfondissement.",
+                phases: [
+                    {
+                        title: "Ancrer les habitudes",
+                        duration: "Mois 1-2",
+                        description: "Transformez vos bonnes intentions en routines solides.",
+                        actions: [
+                            { icon: "📅", title: "Créez votre rituel hebdomadaire", detail: "Bloquez 30 min chaque vendredi pour réfléchir à votre semaine sous l'angle régénératif." },
+                            { icon: "✅", title: "Checklist quotidienne", detail: "Chaque jour, posez-vous : « Ai-je fait grandir quelqu'un aujourd'hui ? »" },
+                            { icon: "🔔", title: "Rappels stratégiques", detail: "Programmez des rappels pour vos pratiques clés (feedback, reconnaissance, écoute)." }
+                        ]
+                    },
+                    {
+                        title: "Approfondir votre pratique",
+                        duration: "Mois 2-4",
+                        description: "Passez du « faire » au « faire bien ».",
+                        actions: [
+                            { icon: "📖", title: "Lisez un livre de fond", detail: "Choisissez un ouvrage sur votre dimension la plus faible et appliquez une idée par chapitre." },
+                            { icon: "🎧", title: "Écoutez des podcasts management", detail: "20 min par jour en transport : Artisan Développeur, Culture RH, Les Couilles sur la table." },
+                            { icon: "🔬", title: "Expérimentez une nouvelle pratique", detail: "Chaque mois, testez une technique découverte dans vos lectures/écoutes." }
+                        ]
+                    },
+                    {
+                        title: "Mesurer et ajuster",
+                        duration: "Mois 4-6",
+                        description: "Vérifiez que vos efforts portent leurs fruits.",
+                        actions: [
+                            { icon: "📊", title: "Sondez votre équipe", detail: "Créez un mini-questionnaire anonyme de 5 questions sur votre management." },
+                            { icon: "💬", title: "Sollicitez du feedback direct", detail: "Demandez à 3 personnes : « Qu'est-ce que je pourrais faire de mieux pour toi ? »" },
+                            { icon: "🔄", title: "Refaites ce test", detail: "Dans 3 mois, repassez le diagnostic pour mesurer votre progression." }
+                        ]
+                    }
+                ]
+            },
+            "31-35": {
+                badge: "En bonne voie",
+                title: "🌱 Manager en transition active",
+                description: "Vous avez dépassé le stade de la simple prise de conscience et vous expérimentez activement de nouvelles pratiques. C'est le moment le plus excitant mais aussi le plus fragile. Les résistances vont se manifester, les doutes aussi. Tenez bon !",
+                planIntro: "Vous êtes dans la zone de transformation. L'enjeu est de maintenir l'élan tout en consolidant vos acquis. Un pas après l'autre.",
+                phases: [
+                    {
+                        title: "Stabiliser vos acquis",
+                        duration: "Mois 1",
+                        description: "Avant d'aller plus loin, consolidez ce qui fonctionne.",
+                        actions: [
+                            { icon: "📝", title: "Listez vos 3 victoires récentes", detail: "Écrivez concrètement ce que vous avez changé et les résultats obtenus." },
+                            { icon: "🛡️", title: "Protégez vos nouvelles habitudes", detail: "Identifiez ce qui pourrait les menacer et préparez des parades." },
+                            { icon: "🎉", title: "Célébrez vos progrès", detail: "Partagez une réussite avec votre équipe ou un pair. La reconnaissance renforce la motivation." }
+                        ]
+                    },
+                    {
+                        title: "Travailler vos points faibles",
+                        duration: "Mois 2-3",
+                        description: "Concentrez-vous sur 2-3 dimensions prioritaires.",
+                        actions: [
+                            { icon: "🎯", title: "Choisissez 3 dimensions à travailler", detail: "Sélectionnez celles avec le plus d'impact potentiel sur votre quotidien." },
+                            { icon: "📅", title: "Une action par semaine", detail: "Pour chaque dimension, planifiez une micro-action hebdomadaire concrète." },
+                            { icon: "📓", title: "Tenez un journal de bord", detail: "Notez chaque jour une observation, un apprentissage, une question." }
+                        ]
+                    },
+                    {
+                        title: "S'entourer et persévérer",
+                        duration: "Mois 3-6",
+                        description: "Vous n'avez pas à faire ce chemin seul.",
+                        actions: [
+                            { icon: "🤝", title: "Trouvez un allié", detail: "Identifiez un collègue manager avec qui échanger régulièrement sur vos pratiques." },
+                            { icon: "👤", title: "Cherchez un mentor", detail: "Trouvez quelqu'un de plus avancé qui peut vous guider dans les moments de doute." },
+                            { icon: "📚", title: "Rejoignez une communauté", detail: "Groupe LinkedIn, meetup local, communauté en ligne : ne restez pas isolé." }
+                        ]
+                    }
+                ]
+            },
+            "26-30": {
+                badge: "Bases solides",
+                title: "🌾 Manager en éveil",
+                description: "Vous avez commencé à bouger les lignes et certaines pratiques régénératives émergent dans votre management. C'est un excellent début ! Rome ne s'est pas construite en un jour, et un management régénératif non plus. L'important est de maintenir le cap.",
+                planIntro: "Vous avez posé les premières pierres. L'enjeu maintenant est de transformer ces prémices en habitudes durables. Patience et constance.",
+                phases: [
+                    {
+                        title: "Consolider les bases",
+                        duration: "Mois 1-2",
+                        description: "Renforcez ce qui commence à fonctionner.",
+                        actions: [
+                            { icon: "✅", title: "Identifiez vos quick wins", detail: "Repérez 2-3 pratiques simples que vous pouvez systématiser dès maintenant." },
+                            { icon: "⏰", title: "Bloquez du temps dédié", detail: "Réservez 1h par semaine pour réfléchir à votre pratique managériale." },
+                            { icon: "🎯", title: "Fixez-vous un objectif SMART", detail: "Un seul objectif précis pour les 2 prochains mois. Pas plus." }
+                        ]
+                    },
+                    {
+                        title: "Développer vos compétences",
+                        duration: "Mois 2-4",
+                        description: "Investissez dans votre formation.",
+                        actions: [
+                            { icon: "📖", title: "Lisez un livre fondateur", detail: "Choisissez parmi : « Reinventing Organizations », « Leaders Eat Last », « La vérité sur ce qui nous motive »." },
+                            { icon: "🎓", title: "Suivez un MOOC", detail: "OpenClassrooms, Coursera ou LinkedIn Learning proposent d'excellentes formations management." },
+                            { icon: "🎧", title: "15 min de podcast par jour", detail: "Transformez vos trajets en temps d'apprentissage." }
+                        ]
+                    },
+                    {
+                        title: "Passer à l'action structurée",
+                        duration: "Mois 4-6",
+                        description: "Mettez en pratique ce que vous apprenez.",
+                        actions: [
+                            { icon: "🔬", title: "Une expérimentation par mois", detail: "Testez une nouvelle pratique, observez les résultats, ajustez ou abandonnez." },
+                            { icon: "💬", title: "Demandez du feedback", detail: "Interrogez votre équipe sur votre évolution. Leur perception est précieuse." },
+                            { icon: "📊", title: "Mesurez votre progression", detail: "Refaites ce test dans 3 mois pour voir le chemin parcouru." }
+                        ]
+                    }
+                ]
+            },
+            "21-25": {
+                badge: "En construction",
+                title: "🌰 Manager en questionnement",
+                description: "Vous êtes conscient qu'il existe d'autres façons de manager et vous commencez à vous poser les bonnes questions. C'est le début du voyage ! Ne vous découragez pas : chaque grand changement commence par une remise en question.",
+                planIntro: "Vous êtes au début du chemin. L'enjeu est de transformer votre prise de conscience en actions concrètes, une étape à la fois.",
+                phases: [
+                    {
+                        title: "Comprendre où vous en êtes",
+                        duration: "Mois 1",
+                        description: "Faites un état des lieux honnête de votre pratique actuelle.",
+                        actions: [
+                            { icon: "🔍", title: "Auto-diagnostic approfondi", detail: "Pour chaque dimension faible, notez un exemple concret de situation où vous pourriez mieux faire." },
+                            { icon: "👂", title: "Écoutez votre équipe", detail: "Organisez des entretiens individuels de 20 min pour comprendre leurs besoins réels." },
+                            { icon: "📝", title: "Identifiez vos blocages", detail: "Qu'est-ce qui vous empêche d'être le manager que vous aimeriez être ?" }
+                        ]
+                    },
+                    {
+                        title: "Choisir votre premier combat",
+                        duration: "Mois 2-3",
+                        description: "Concentrez-vous sur UNE dimension prioritaire.",
+                        actions: [
+                            { icon: "🎯", title: "Sélectionnez votre priorité", detail: "Choisissez la dimension qui aura le plus d'impact immédiat sur votre équipe." },
+                            { icon: "📅", title: "Planifiez une action par semaine", detail: "Des micro-actions de 15-30 min maximum. La constance prime sur l'intensité." },
+                            { icon: "📓", title: "Notez vos observations", detail: "Tenez un carnet de bord de vos tentatives, réussites et apprentissages." }
+                        ]
+                    },
+                    {
+                        title: "Chercher du soutien",
+                        duration: "Mois 3-6",
+                        description: "Vous n'avez pas à vous transformer seul.",
+                        actions: [
+                            { icon: "🤝", title: "Trouvez un mentor", detail: "Identifiez un manager que vous admirez et demandez-lui 30 min par mois de conseils." },
+                            { icon: "📚", title: "Formez-vous", detail: "Inscrivez-vous à une formation courte (1-2 jours) sur le management ou le leadership." },
+                            { icon: "👥", title: "Rejoignez un groupe de pairs", detail: "Échangez avec d'autres managers en questionnement pour partager doutes et solutions." }
+                        ]
+                    }
+                ]
+            },
+            "16-20": {
+                badge: "Début de parcours",
+                title: "🌱 Manager en éveil naissant",
+                description: "Vous êtes au tout début de la prise de conscience. Le simple fait d'avoir fait ce test montre que vous cherchez à progresser. C'est énorme ! La route est longue, mais chaque pas compte. Commencez petit, mais commencez.",
+                planIntro: "Vous partez de loin, mais c'est OK. L'important est de commencer. Un tout petit pas chaque jour vaut mieux qu'un grand bond jamais fait.",
+                phases: [
+                    {
+                        title: "Prendre conscience",
+                        duration: "Mois 1",
+                        description: "Observez votre pratique actuelle sans jugement.",
+                        actions: [
+                            { icon: "👁️", title: "Observez-vous en action", detail: "Pendant une semaine, notez chaque soir : qu'ai-je fait de bien ? Qu'aurais-je pu faire autrement ?" },
+                            { icon: "🎯", title: "Choisissez UN seul focus", detail: "Parmi les 10 dimensions, laquelle vous semble la plus accessible à améliorer ?" },
+                            { icon: "📖", title: "Lisez un article par jour", detail: "5 min de lecture sur le management. LinkedIn, Medium, ou blogs spécialisés." }
+                        ]
+                    },
+                    {
+                        title: "Premiers pas concrets",
+                        duration: "Mois 2-3",
+                        description: "Passez de la réflexion à l'action, même minime.",
+                        actions: [
+                            { icon: "✅", title: "Une micro-action par semaine", detail: "Exemple : dire « merci » à un collaborateur pour quelque chose de précis." },
+                            { icon: "💬", title: "Une conversation authentique par semaine", detail: "Posez une vraie question à un collaborateur et écoutez vraiment la réponse." },
+                            { icon: "📝", title: "Notez vos progrès", detail: "Même infimes, ils comptent. Un carnet ou une note sur votre téléphone." }
+                        ]
+                    },
+                    {
+                        title: "Installer la dynamique",
+                        duration: "Mois 3-6",
+                        description: "Transformez vos premiers pas en habitude.",
+                        actions: [
+                            { icon: "⏰", title: "Ritualisez vos pratiques", detail: "Même jour, même heure : créez des rendez-vous avec vous-même." },
+                            { icon: "🎓", title: "Formez-vous", detail: "Un MOOC, un livre, une conférence en ligne. Nourrissez votre réflexion." },
+                            { icon: "🔄", title: "Refaites ce test", detail: "Dans 3 mois, mesurez vos progrès. Vous serez surpris !" }
+                        ]
+                    }
+                ]
+            },
+            "11-15": {
+                badge: "Point de départ",
+                title: "🌾 Manager en début de chemin",
+                description: "Ce score indique que le management régénératif est encore un territoire largement inexploré pour vous. Mais voici la bonne nouvelle : vous venez de faire le premier pas en passant ce test. La prise de conscience est le fondement de tout changement.",
+                planIntro: "Vous avez beaucoup de chemin à parcourir, mais chaque expert a un jour été débutant. L'important est de commencer, même modestement.",
+                phases: [
+                    {
+                        title: "Décider de changer",
+                        duration: "Semaines 1-2",
+                        description: "Avant d'agir, clarifiez votre motivation.",
+                        actions: [
+                            { icon: "❓", title: "Posez-vous LA question", detail: "Pourquoi voulez-vous changer ? Écrivez votre réponse. Elle sera votre boussole." },
+                            { icon: "🎯", title: "Visualisez votre objectif", detail: "Imaginez-vous dans 1 an. Quel manager voulez-vous être devenu ?" },
+                            { icon: "📅", title: "Engagez-vous", detail: "Bloquez 15 min par jour dans votre agenda pour votre développement managérial." }
+                        ]
+                    },
+                    {
+                        title: "Apprendre les bases",
+                        duration: "Mois 1-2",
+                        description: "Formez-vous aux fondamentaux du management humain.",
+                        actions: [
+                            { icon: "📖", title: "Lisez un livre fondateur", detail: "Commencez par « The One Minute Manager » ou « Multipliers » : accessibles et pratiques." },
+                            { icon: "🎧", title: "Écoutez un podcast", detail: "Changement de pied, ou Harvard Business Review France : format court et percutant." },
+                            { icon: "🎬", title: "Regardez une conférence TED", detail: "Simon Sinek « Start with Why » ou Brené Brown sur la vulnérabilité : inspirant et concret." }
+                        ]
+                    },
+                    {
+                        title: "Tenter une première action",
+                        duration: "Mois 2-3",
+                        description: "Passez de la théorie à la pratique.",
+                        actions: [
+                            { icon: "👋", title: "Commencez par le plus simple", detail: "Dites bonjour à chacun le matin. Regardez les gens dans les yeux. Écoutez sans interrompre." },
+                            { icon: "💬", title: "Posez une vraie question", detail: "À un collaborateur : « Comment tu vas, vraiment ? » et attendez la vraie réponse." },
+                            { icon: "🙏", title: "Dites merci", detail: "Une fois par jour, remerciez quelqu'un pour quelque chose de précis et sincère." }
+                        ]
+                    }
+                ]
+            },
+            "6-10": {
+                badge: "Terrain vierge",
+                title: "🌍 Manager à transformer",
+                description: "Votre score révèle un écart significatif avec les pratiques du management régénératif. Ce n'est pas un jugement, c'est un constat. La bonne nouvelle ? Vous avez un potentiel de progression énorme. Chaque pas sera une victoire visible.",
+                planIntro: "Vous partez de très loin, mais c'est peut-être une chance : vous n'avez pas de mauvaises habitudes à désapprendre. Tout est à construire, et c'est excitant.",
+                phases: [
+                    {
+                        title: "Comprendre l'urgence",
+                        duration: "Semaine 1",
+                        description: "Prenez conscience de l'impact de votre management actuel.",
+                        actions: [
+                            { icon: "🔍", title: "Faites votre examen de conscience", detail: "Listez honnêtement : combien de personnes ont quitté votre équipe ? Pourquoi ?" },
+                            { icon: "💬", title: "Demandez un feedback brutal", detail: "À un collègue de confiance : « Qu'est-ce que je fais mal comme manager ? »" },
+                            { icon: "📝", title: "Écrivez vos engagements", detail: "3 choses que vous vous engagez à changer. Signez et datez." }
+                        ]
+                    },
+                    {
+                        title: "Les fondamentaux humains",
+                        duration: "Mois 1-2",
+                        description: "Revenez aux bases de la relation humaine.",
+                        actions: [
+                            { icon: "👂", title: "Apprenez à écouter", detail: "Dans chaque conversation, laissez l'autre finir avant de parler. Comptez 3 secondes." },
+                            { icon: "🙏", title: "Pratiquez la gratitude", detail: "Chaque jour, remerciez sincèrement une personne pour quelque chose de précis." },
+                            { icon: "❌", title: "Arrêtez de critiquer", detail: "Pendant 1 mois, transformez chaque critique en question : « Comment pourrait-on... ? »" }
+                        ]
+                    },
+                    {
+                        title: "Chercher de l'aide",
+                        duration: "Mois 2-6",
+                        description: "Vous ne pouvez pas vous transformer seul.",
+                        actions: [
+                            { icon: "👤", title: "Trouvez un coach", detail: "Investissez dans un accompagnement professionnel. C'est le meilleur investissement." },
+                            { icon: "📚", title: "Formez-vous intensivement", detail: "Une formation de plusieurs jours sur le management. Prenez du recul sur vos pratiques." },
+                            { icon: "🔄", title: "Acceptez de vous remettre en question", detail: "Votre façon de faire n'est pas la seule. Ouvrez-vous à d'autres modèles." }
+                        ]
+                    }
+                ]
+            },
+            "0-5": {
+                badge: "Urgence transformation",
+                title: "⚠️ Alerte management",
+                description: "Ce score très bas indique une pratique managériale qui nécessite une remise en question profonde. Ce n'est pas une fatalité, mais un signal d'alarme. Le fait que vous ayez fait ce test montre que vous êtes prêt à entendre ce message. C'est le premier pas.",
+                planIntro: "La situation est critique, mais pas désespérée. Cependant, elle nécessite une action immédiate et un accompagnement professionnel.",
+                phases: [
+                    {
+                        title: "Action immédiate",
+                        duration: "Cette semaine",
+                        description: "Des mesures d'urgence pour stopper la dégradation.",
+                        actions: [
+                            { icon: "🛑", title: "STOP aux comportements toxiques", detail: "Identifiez votre pire habitude managériale. Arrêtez-la immédiatement." },
+                            { icon: "💬", title: "Parlez à votre N+1", detail: "Exprimez votre besoin d'aide et de formation. Demandez un accompagnement." },
+                            { icon: "👤", title: "Consultez un professionnel", detail: "Coach, psy du travail, ou mentor : vous avez besoin d'un regard externe." }
+                        ]
+                    },
+                    {
+                        title: "Reconstruction des bases",
+                        duration: "Mois 1-3",
+                        description: "Réapprenez les fondamentaux du management.",
+                        actions: [
+                            { icon: "🎓", title: "Formation intensive", detail: "Inscrivez-vous à une formation certifiante en management de plusieurs jours." },
+                            { icon: "👤", title: "Coaching individuel", detail: "Engagez un coach pour un accompagnement de 3-6 mois minimum." },
+                            { icon: "📖", title: "Lecture quotidienne", detail: "15 min par jour de lecture sur le management et le leadership." }
+                        ]
+                    },
+                    {
+                        title: "Reconstruire la confiance",
+                        duration: "Mois 3-12",
+                        description: "Réparez les relations avec votre équipe.",
+                        actions: [
+                            { icon: "🙏", title: "Excusez-vous", detail: "Si nécessaire, présentez des excuses sincères à votre équipe pour vos erreurs passées." },
+                            { icon: "👂", title: "Écoutez vraiment", detail: "Organisez des entretiens individuels pour comprendre les besoins de chacun." },
+                            { icon: "📊", title: "Mesurez vos progrès", detail: "Refaites ce test tous les 2 mois. Chaque point gagné est une victoire." }
+                        ]
+                    }
+                ]
+            }
+        };
+
+        let answers = {};
+
+        // Generate questions HTML
+        function generateQuestions() {
+            const container = document.getElementById('questions-container');
+            questions.forEach(q => {
+                const html = `
+                    <div class="question-card" id="question-${q.id}">
+                        <div class="question-header">
+                            <span class="question-number">${q.id}</span>
+                            <span class="question-title">${q.title}</span>
+                        </div>
+                        <p class="question-main">${q.question}</p>
+                        <p class="question-context">${q.context}</p>
+                        <div class="question-indicators">
+                            <h4>🔍 Pour vous aider à répondre :</h4>
+                            <ul>
+                                ${q.indicators.map(ind => `<li>${ind}</li>`).join('')}
+                            </ul>
+                        </div>
+                        <div class="rating-container">
+                            ${[1,2,3,4,5].map(n => `
+                                <button class="rating-btn" data-question="${q.id}" data-value="${n}" onclick="selectRating(${q.id}, ${n})">${n}</button>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+                container.innerHTML += html;
+            });
+        }
+
+        function selectRating(questionId, value) {
+            document.querySelectorAll(`[data-question="${questionId}"]`).forEach(btn => {
+                btn.classList.remove('selected');
+            });
+            document.querySelector(`[data-question="${questionId}"][data-value="${value}"]`).classList.add('selected');
+            answers[questionId] = value;
+            updateProgress();
+        }
+
+        function updateProgress() {
+            const answered = Object.keys(answers).length;
+            const progress = (answered / 10) * 100;
+            document.getElementById('current-q').textContent = answered;
+            document.getElementById('progress-fill').style.width = progress + '%';
+            const submitBtn = document.getElementById('submit-btn');
+            const submitHint = document.getElementById('submit-hint');
+            if (answered >= 10) {
+                submitBtn.disabled = false;
+                submitHint.textContent = '✓ Toutes les questions sont complétées !';
+                submitHint.style.color = '#2E7D32';
+            } else {
+                submitBtn.disabled = true;
+                submitHint.textContent = `Encore ${10 - answered} question(s) à répondre`;
+                submitHint.style.color = '#9E9E9E';
+            }
+        }
+
+        function getResultLevel(score) {
+            if (score >= 46) return "46-50";
+            if (score >= 41) return "41-45";
+            if (score >= 36) return "36-40";
+            if (score >= 31) return "31-35";
+            if (score >= 26) return "26-30";
+            if (score >= 21) return "21-25";
+            if (score >= 16) return "16-20";
+            if (score >= 11) return "11-15";
+            if (score >= 6) return "6-10";
+            return "0-5";
+        }
+
+        function getLevelNumber(score) {
+            return Math.min(10, Math.max(1, Math.ceil(score / 5)));
+        }
+
+        function showResults() {
+            const totalScore = Object.values(answers).reduce((sum, val) => sum + val, 0);
+            const levelKey = getResultLevel(totalScore);
+            const result = resultsData[levelKey];
+            const levelNum = getLevelNumber(totalScore);
+
+            document.getElementById('quiz-section').style.display = 'none';
+            document.getElementById('results-section').style.display = 'block';
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+
+            // Score display
+            document.getElementById('total-score').textContent = totalScore;
+            document.getElementById('score-circle').className = `score-circle level-${levelNum}`;
+            document.getElementById('result-badge').textContent = result.badge;
+            document.getElementById('result-title').textContent = result.title;
+            document.getElementById('result-description').textContent = result.description;
+
+            // Strengths and weaknesses
+            const sortedScores = questions.map(q => ({
+                title: q.title,
+                score: answers[q.id]
+            })).sort((a, b) => b.score - a.score);
+
+            const strengthsList = document.getElementById('strengths-list');
+            const weaknessesList = document.getElementById('weaknesses-list');
+            strengthsList.innerHTML = sortedScores.slice(0, 3).map(s => `
+                <li>
+                    <span>${s.title}</span>
+                    <span class="score-badge ${s.score >= 4 ? 'high' : s.score >= 3 ? 'medium' : 'low'}">${s.score}/5</span>
+                </li>
+            `).join('');
+            weaknessesList.innerHTML = sortedScores.slice(-3).reverse().map(s => `
+                <li>
+                    <span>${s.title}</span>
+                    <span class="score-badge ${s.score >= 4 ? 'high' : s.score >= 3 ? 'medium' : 'low'}">${s.score}/5</span>
+                </li>
+            `).join('');
+
+            // Score breakdown
+            const breakdownContainer = document.getElementById('scores-breakdown');
+            breakdownContainer.innerHTML = questions.map(q => {
+                const score = answers[q.id];
+                const percentage = (score / 5) * 100;
+                const bgColor = score >= 4 ? '#2E7D32' : score >= 3 ? '#F9A825' : '#E64A19';
+                return `
+                    <div class="score-bar">
+                        <div class="score-bar-header">
+                            <span class="score-bar-title">${q.title}</span>
+                            <span class="score-bar-value" style="background: ${bgColor}; color: white;">${score}/5</span>
+                        </div>
+                        <div class="score-bar-track">
+                            <div class="score-bar-fill score-${score}" style="width: ${percentage}%"></div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            // Priority focus (lowest scores)
+            const priorityItems = document.getElementById('priority-items');
+            const lowest = sortedScores.slice(-2);
+            priorityItems.innerHTML = lowest.map(s => {
+                const q = questions.find(q => q.title === s.title);
+                return `
+                    <div class="priority-item">
+                        <h4>🎯 ${s.title} (${s.score}/5)</h4>
+                        <p><strong>Question clé :</strong> ${q.question}</p>
+                        <p><strong>Premier pas :</strong> ${q.indicators[0]}</p>
+                    </div>
+                `;
+            }).join('');
+
+            // Action plan
+            document.getElementById('plan-intro').textContent = result.planIntro;
+            const timeline = document.getElementById('action-timeline');
+            timeline.innerHTML = result.phases.map(phase => `
+                <div class="action-phase">
+                    <div class="phase-header">
+                        <span class="phase-title">${phase.title}</span>
+                        <span class="phase-duration">${phase.duration}</span>
+                    </div>
+                    <p class="phase-description">${phase.description}</p>
+                    <ul class="phase-actions">
+                        ${phase.actions.map(action => `
+                            <li>
+                                <span class="action-icon">${action.icon}</span>
+                                <div class="action-content">
+                                    <div class="action-title">${action.title}</div>
+                                    <div class="action-detail">${action.detail}</div>
+                                </div>
+                            </li>
+                        `).join('')}
+                    </ul>
+                </div>
+            `).join('');
+        }
+
+        function restartQuiz() {
+            answers = {};
+            document.querySelectorAll('.rating-btn').forEach(btn => btn.classList.remove('selected'));
+            document.getElementById('quiz-section').style.display = 'block';
+            document.getElementById('results-section').style.display = 'none';
+            updateProgress();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Initialize
+        generateQuestions();
+    </script>
+</body>
+</html>
